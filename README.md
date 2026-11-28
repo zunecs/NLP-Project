@@ -3,6 +3,11 @@
 TF-IDF vs. Sentence-BERT on negated reviews.<br>
 ARTI 404 Natural Language Processing · Group 1 · Dr. Mohammed Mosuily<br>
 
+| Name | ID |
+|---|---|
+| Abdulrahman Saleh Alaamri (Leader) | 2240002427 |
+| Abdullah Mohammad Alsubaie | 2240003511 |
+
 [Open in Colab](https://colab.research.google.com/github/zunecs/review-sentiment/blob/main/review_sentiment.ipynb)
 
 ## Overview
@@ -30,6 +35,3 @@ Sentence-BERT is better overall (McNemar p = 0.007), but neither method is relia
 
 ## Data
 Kotzias et al. (2015), [UCI Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences).
-
-## Team
-Abdulrahman Saleh Alaamri (2240002427) · Abdullah Mohammad Alsubaie (2240003511)
