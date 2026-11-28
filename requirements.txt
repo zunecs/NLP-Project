@@ -4,3 +4,4 @@ pandas==2.2.3
 scikit-learn==1.6.1
 torch==2.14.1
 sentence-transformers==5.7.0
+gradio==6.31.0
