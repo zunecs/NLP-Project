@@ -1,7 +1,12 @@
 # Review Sentiment Analysis
 
 TF-IDF vs. Sentence-BERT on negated reviews.<br>
-ARTI 404 Natural Language Processing · Group 1 · Imam Abdulrahman Bin Faisal University
+ARTI 404 Natural Language Processing · Group 1 · Dr. Mohammed Mosuily<br>
+
+| Name | ID |
+|---|---|
+| Abdulrahman Saleh Alaamri (Leader) | 2240002427 |
+| Abdullah Mohammad Alsubaie | 2240003511 |
 
 [Open in Colab](https://colab.research.google.com/github/zunecs/review-sentiment/blob/main/review_sentiment.ipynb)
 
