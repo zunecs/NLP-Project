@@ -1,0 +1,4 @@
+split,size,positive,negative,negated
+train,2085,1041,1044,501
+dev,447,224,223,118
+test,447,223,224,93

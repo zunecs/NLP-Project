@@ -1,0 +1,16 @@
+group,n,method,accuracy,macro_f1
+Full test,447,baseline,0.5011,0.3338
+Full test,447,method1,0.8277,0.8277
+Full test,447,method2,0.8859,0.8859
+Negated,93,baseline,0.7957,0.4431
+Negated,93,method1,0.8387,0.7097
+Negated,93,method2,0.828,0.7244
+Not negated,354,baseline,0.4237,0.2976
+Not negated,354,method1,0.8249,0.8177
+Not negated,354,method2,0.9011,0.8989
+"Negated, truly Positive",19,baseline,0.0,
+"Negated, truly Positive",19,method1,0.4211,
+"Negated, truly Positive",19,method2,0.5263,
+"Negated, truly Negative",74,baseline,1.0,
+"Negated, truly Negative",74,method1,0.9459,
+"Negated, truly Negative",74,method2,0.9054,

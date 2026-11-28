@@ -1,0 +1,5 @@
+author,text,label,method1,method2,negated
+Abdulrahman,"Honestly not bad at all, the delivery was quick and the food was still hot.",1,0,1,True
+Abdulrahman,I wanted to like this restaurant but the waiter ignored us for 10 minutes.,0,0,0,False
+Abdullah,"The charger stopped working after a month, I don't recommend it.",0,0,0,True
+Abdullah,"Never had a strong phone case like this, dropped it twice and no harm.",1,0,0,True

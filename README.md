@@ -1,4 +1,5 @@
 # Review Sentiment Analysis: TF-IDF vs. Sentence-BERT on Negated Reviews
+[Open in Colab](https://colab.research.google.com/github/zunecs/review-sentiment/blob/main/review_sentiment.ipynb) · Runtime: CPU
 
 ARTI 404 – Natural Language Processing · Section 7MA2 · Group 1
 Imam Abdulrahman Bin Faisal University (CCSIT) · First Semester 2026–2027
